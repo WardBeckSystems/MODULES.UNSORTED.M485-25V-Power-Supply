@@ -34,7 +34,7 @@ Wiki page: [M485](../../../../PAGES/M485.md)
 - **Words (OCR):** 46 in 37 lines: 4.53 · 130 DIA= · CSK 828 TO · 25DIA  ~ 2PLACES · 70 · 450 · 250 - · 4.030 · #4-40 UNC ~ZPLACES · 390 · "375 · 187
 - **Title block:** (278, 16)–(431, 83) mm: ISSUE DATE · REVISION · APP: · WBS WARD-BECK systeMS · ENG_ · EDGE · CONNECTOR · CKD E Tho · MTG: · BRKT · APP · SCALE 1:1 · 485-03-006 · ISSUE · XX 1.015 · XxxI.Oos
 
-Every curve, box, word and wire group: [1979 - 485-03-006 - EDGE CONNECTOR MTG. BRKT - DRN P. Mahoney - ISS 1 (traced).json](../MECHANICAL/1979%20-%20485-03-006%20-%20EDGE%20CONNECTOR%20MTG.%20BRKT%20-%20DRN%20P.%20Mahoney%20-%20ISS%201%20(traced).json) (the CAD file: `1979 - 485-03-006 - EDGE CONNECTOR MTG. BRKT - DRN P. Mahoney - ISS 1 (traced).dxf`).
+Every curve, box, word and wire group: [1979 - 485-03-006 - EDGE CONNECTOR MTG. BRKT - DRN P. Mahoney - ISS 1 (traced).json](../MECHANICAL/1979%20-%20485-03-006%20-%20EDGE%20CONNECTOR%20MTG.%20BRKT%20-%20DRN%20P.%20Mahoney%20-%20ISS%201%20%28traced%29.json) (the CAD file: `1979 - 485-03-006 - EDGE CONNECTOR MTG. BRKT - DRN P. Mahoney - ISS 1 (traced).dxf`).
 
 ## Full text
 

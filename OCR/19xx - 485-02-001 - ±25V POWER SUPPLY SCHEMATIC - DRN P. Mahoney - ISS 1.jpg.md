@@ -34,7 +34,7 @@ Wiki page: [M485](../../../../PAGES/M485.md)
 - **Title block:** (280, 12)–(432, 81) mm: APP · ISSUE DATE · REVISION · WBS WARD-BECK SYSTEMS · DRNPMAHONsY · M485 · ENG_ · +25V · POWER SUPPLY · SCHEMATIC · APP · SCALE · ISSUE · 485-02-001
 - **Wiring (first pass):** 41 connected wire groups from 215 runs; labelled ends: 182 mm → 34oouF, 75v, s,10, 340ouF; 122 mm → RA, 0.472, CRB, 4003; 119 mm → TBI; 117 mm → CRS, IN4004, 41, Fi 2.5A; 109 mm → C2, 340ouF, 75v, F2
 
-Every curve, box, word and wire group: [19xx - 485-02-001 - ±25V POWER SUPPLY SCHEMATIC - DRN P. Mahoney - ISS 1 (traced).json](../SCHEMATICS/19xx%20-%20485-02-001%20-%20%C2%B125V%20POWER%20SUPPLY%20SCHEMATIC%20-%20DRN%20P.%20Mahoney%20-%20ISS%201%20(traced).json) (the CAD file: `19xx - 485-02-001 - ±25V POWER SUPPLY SCHEMATIC - DRN P. Mahoney - ISS 1 (traced).dxf`).
+Every curve, box, word and wire group: [19xx - 485-02-001 - ±25V POWER SUPPLY SCHEMATIC - DRN P. Mahoney - ISS 1 (traced).json](../SCHEMATICS/19xx%20-%20485-02-001%20-%20%C2%B125V%20POWER%20SUPPLY%20SCHEMATIC%20-%20DRN%20P.%20Mahoney%20-%20ISS%201%20%28traced%29.json) (the CAD file: `19xx - 485-02-001 - ±25V POWER SUPPLY SCHEMATIC - DRN P. Mahoney - ISS 1 (traced).dxf`).
 
 ## Full text
 

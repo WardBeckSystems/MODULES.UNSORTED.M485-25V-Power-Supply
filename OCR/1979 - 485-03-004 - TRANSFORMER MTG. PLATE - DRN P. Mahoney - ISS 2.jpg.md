@@ -34,7 +34,7 @@ Wiki page: [M485](../../../../PAGES/M485.md)
 - **Words (OCR):** 47 in 35 lines: .66 · 2.250 · 203 DIA: APLACES · ~.75DIA: · 3.200 3.75 · 2.750 · 1.375 · 25 · 350 · 3.640 · #6-32 UNC ~APLACES · (BoTh FLANGES)
 - **Title block:** (278, 13)–(431, 81) mm: 2/80 Width SHORTENED By · 160 · ISSUE DATE · REVISION · APP · WBS WARD-BECK SYSTEMS · TRANSFORMER · ENG · CKD AE "/ho · MTG: PLATE · APP · SCALE 1:1 · ISSUE · XX 1.015 · 485-03-004 · XXX .005
 
-Every curve, box, word and wire group: [1979 - 485-03-004 - TRANSFORMER MTG. PLATE - DRN P. Mahoney - ISS 2 (traced).json](../MECHANICAL/1979%20-%20485-03-004%20-%20TRANSFORMER%20MTG.%20PLATE%20-%20DRN%20P.%20Mahoney%20-%20ISS%202%20(traced).json) (the CAD file: `1979 - 485-03-004 - TRANSFORMER MTG. PLATE - DRN P. Mahoney - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [1979 - 485-03-004 - TRANSFORMER MTG. PLATE - DRN P. Mahoney - ISS 2 (traced).json](../MECHANICAL/1979%20-%20485-03-004%20-%20TRANSFORMER%20MTG.%20PLATE%20-%20DRN%20P.%20Mahoney%20-%20ISS%202%20%28traced%29.json) (the CAD file: `1979 - 485-03-004 - TRANSFORMER MTG. PLATE - DRN P. Mahoney - ISS 2 (traced).dxf`).
 
 ## Full text
 
